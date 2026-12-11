@@ -1,0 +1,83 @@
+{
+ "menu": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 58.681818,
+  "files": {
+   "base": "menu.mp3"
+  }
+ },
+ "villaggio": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 60.5,
+  "files": {
+   "base": "villaggio.mp3",
+   "lotta": "villaggio_lotta.mp3"
+  }
+ },
+ "risaie": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 46.214286,
+  "files": {
+   "base": "risaie.mp3",
+   "lotta": "risaie_lotta.mp3"
+  }
+ },
+ "santuario": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 53.833333,
+  "files": {
+   "base": "santuario.mp3",
+   "lotta": "santuario_lotta.mp3"
+  }
+ },
+ "montagna": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 53.833333,
+  "files": {
+   "base": "montagna.mp3",
+   "lotta": "montagna_lotta.mp3"
+  }
+ },
+ "rocca": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 50.155172,
+  "files": {
+   "base": "rocca.mp3",
+   "lotta": "rocca_lotta.mp3"
+  }
+ },
+ "boss_capitano": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 40.5,
+  "files": {
+   "base": "boss_capitano.mp3"
+  }
+ },
+ "boss_goriki": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 48.5,
+  "files": {
+   "base": "boss_goriki.mp3"
+  }
+ },
+ "vittoria": {
+  "loop": false,
+  "files": {
+   "base": "vittoria.mp3"
+  }
+ },
+ "sconfitta": {
+  "loop": false,
+  "files": {
+   "base": "sconfitta.mp3"
+  }
+ }
+}
