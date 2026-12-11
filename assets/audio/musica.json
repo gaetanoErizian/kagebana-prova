@@ -79,5 +79,48 @@
   "files": {
    "base": "sconfitta.mp3"
   }
+ },
+ "acque": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 58.1,
+  "files": {
+   "base": "acque.mp3",
+   "lotta": "acque_lotta.mp3"
+  }
+ },
+ "mare": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 46.951613,
+  "files": {
+   "base": "mare.mp3",
+   "lotta": "mare_lotta.mp3"
+  }
+ },
+ "grotte": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 51.026316,
+  "files": {
+   "base": "grotte.mp3",
+   "lotta": "grotte_lotta.mp3"
+  }
+ },
+ "boss_sorelle": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 38.394737,
+  "files": {
+   "base": "boss_sorelle.mp3"
+  }
+ },
+ "boss_umibozu": {
+  "loop": true,
+  "loopStart": 0.5,
+  "loopEnd": 51.928571,
+  "files": {
+   "base": "boss_umibozu.mp3"
+  }
  }
 }
