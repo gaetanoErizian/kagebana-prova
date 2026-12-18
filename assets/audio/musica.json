@@ -1,16 +1,16 @@
 {
  "menu": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 58.681818,
+  "loopStart": 0.25,
+  "loopEnd": 53.1965,
   "files": {
    "base": "menu.mp3"
   }
  },
  "villaggio": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 60.5,
+  "loopStart": 0.25,
+  "loopEnd": 43.1655,
   "files": {
    "base": "villaggio.mp3",
    "lotta": "villaggio_lotta.mp3"
@@ -18,8 +18,8 @@
  },
  "risaie": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 46.214286,
+  "loopStart": 0.25,
+  "loopEnd": 43.1655,
   "files": {
    "base": "risaie.mp3",
    "lotta": "risaie_lotta.mp3"
@@ -27,8 +27,8 @@
  },
  "santuario": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 53.833333,
+  "loopStart": 0.25,
+  "loopEnd": 43.1655,
   "files": {
    "base": "santuario.mp3",
    "lotta": "santuario_lotta.mp3"
@@ -36,8 +36,8 @@
  },
  "montagna": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 53.833333,
+  "loopStart": 0.25,
+  "loopEnd": 43.1655,
   "files": {
    "base": "montagna.mp3",
    "lotta": "montagna_lotta.mp3"
@@ -45,8 +45,8 @@
  },
  "rocca": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 50.155172,
+  "loopStart": 0.25,
+  "loopEnd": 43.2178,
   "files": {
    "base": "rocca.mp3",
    "lotta": "rocca_lotta.mp3"
@@ -54,16 +54,16 @@
  },
  "boss_capitano": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 40.5,
+  "loopStart": 0.25,
+  "loopEnd": 43.1655,
   "files": {
    "base": "boss_capitano.mp3"
   }
  },
  "boss_goriki": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 48.5,
+  "loopStart": 0.25,
+  "loopEnd": 43.2178,
   "files": {
    "base": "boss_goriki.mp3"
   }
@@ -82,8 +82,8 @@
  },
  "acque": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 58.1,
+  "loopStart": 0.25,
+  "loopEnd": 43.1655,
   "files": {
    "base": "acque.mp3",
    "lotta": "acque_lotta.mp3"
@@ -91,8 +91,8 @@
  },
  "mare": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 46.951613,
+  "loopStart": 0.25,
+  "loopEnd": 43.2178,
   "files": {
    "base": "mare.mp3",
    "lotta": "mare_lotta.mp3"
@@ -100,8 +100,8 @@
  },
  "grotte": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 51.026316,
+  "loopStart": 0.25,
+  "loopEnd": 43.2178,
   "files": {
    "base": "grotte.mp3",
    "lotta": "grotte_lotta.mp3"
@@ -109,16 +109,16 @@
  },
  "boss_sorelle": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 38.394737,
+  "loopStart": 0.25,
+  "loopEnd": 43.2178,
   "files": {
    "base": "boss_sorelle.mp3"
   }
  },
  "boss_umibozu": {
   "loop": true,
-  "loopStart": 0.5,
-  "loopEnd": 51.928571,
+  "loopStart": 0.25,
+  "loopEnd": 46.1957,
   "files": {
    "base": "boss_umibozu.mp3"
   }
